@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.0.5"
+  version: "0.0.8"
 
 package:
   name: fasttransform
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/f/fasttransform/fasttransform-${{ version }}.tar.gz
-  sha256: eb8f2c05b95f413df89e834dacb786de053c8280e5843108213311d0010b7bfa
+  sha256: d8055adc0caac4b8ad576914953a9ba7459b4f85fdac861df51ab9bab89bcd88
 
 build:
   number: 0
