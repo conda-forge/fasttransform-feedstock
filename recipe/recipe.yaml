@@ -20,11 +20,11 @@ requirements:
   host:
     - python ${{ python_min }}.*
     - pip
-    - setuptools >=64
+    - setuptools >=77
   run:
     - python >=${{ python_min }}
     - fastcore >=2.2.22
-    - plum-dispatch <2.10
+    - plum-dispatch
     # imported by fasttransform.cast but not declared upstream
     - numpy
 
